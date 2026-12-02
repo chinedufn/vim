@@ -8,7 +8,7 @@ set nocompatible
 """"""""""""""""""""""""""""""""""""""""""""""""""
 " Load Packages
 """"""""""""""""""""""""""""""""""""""""""""""""""
-set packpath=~/.chinedufn-vim/.vim
+set packpath^=~/.chinedufn-vim/.vim
 
 """"""""""""""""""""""""""""""""""""""""""""""""""
 " Pretend to runtime path
